@@ -125,4 +125,4 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 ---
 
-_Desenvolvido por [Seu Nome](https://github.com/gacneto)_
+_Desenvolvido por [Lucas Barcelar](https://github.com/gacneto)_
